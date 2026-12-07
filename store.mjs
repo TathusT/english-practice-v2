@@ -1,0 +1,11 @@
+import {mkdir,readFile,writeFile,readdir,rename} from 'node:fs/promises';
+import {join} from 'node:path';
+const dir=process.env.EJ_DATA_DIR||'user';
+export const key=n=>{n=String(n||'').normalize('NFC').trim().toLowerCase();if(!/^[\p{L}\p{N}_-]{1,40}$/u.test(n))throw Error('Invalid username');return n};
+export const fresh=()=>({xp:0,items:{},favorites:[],theme:'indigo',history:[]});
+export function validate(d){if(!d||!Number.isFinite(d.xp)||d.xp<0||!d.items||typeof d.items!=='object'||Array.isArray(d.items)||!Array.isArray(d.favorites)||!Array.isArray(d.history)||!['indigo','ocean','emerald','rose','lavender','amber','dark','midnight','sand'].includes(d.theme))throw Error('Invalid progress');return d}
+const path=n=>`user/${key(n)}.json`;
+async function blob(){return import('@vercel/blob')}
+export async function read(n){n=key(n);if(process.env.BLOB_READ_WRITE_TOKEN){const {get}=await blob();const r=await get(path(n),{access:'private',useCache:false});if(!r)return null;return JSON.parse(await new Response(r.stream).text())}if(process.env.VERCEL)throw Error('Blob storage is not configured');try{return JSON.parse(await readFile(join(dir,n+'.json'),'utf8'))}catch(e){if(e.code==='ENOENT')return null;throw e}}
+export async function write(n,d){n=key(n);validate(d);const value={...d,username:n,lastUpdated:new Date().toISOString(),revision:crypto.randomUUID()};if(process.env.BLOB_READ_WRITE_TOKEN){const {put}=await blob();await put(path(n),JSON.stringify(value),{access:'private',allowOverwrite:true,addRandomSuffix:false,contentType:'application/json'});}else{if(process.env.VERCEL)throw Error('Blob storage is not configured');await mkdir(dir,{recursive:true});const p=join(dir,n+'.json'),tmp=p+'.'+crypto.randomUUID()+'.tmp';await writeFile(tmp,JSON.stringify(value));await rename(tmp,p)}return value}
+export async function names(){if(process.env.BLOB_READ_WRITE_TOKEN){const {list}=await blob();let cursor,out=[];do{const r=await list({prefix:'user/',cursor});out.push(...r.blobs.map(b=>b.pathname.slice(5,-5)));cursor=r.hasMore?r.cursor:undefined}while(cursor);return out}if(process.env.VERCEL)throw Error('Blob storage is not configured');await mkdir(dir,{recursive:true});return (await readdir(dir)).filter(x=>x.endsWith('.json')).map(x=>x.slice(0,-5))}

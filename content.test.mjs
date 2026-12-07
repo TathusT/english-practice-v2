@@ -1,0 +1,2 @@
+import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';
+for(const name of ['vocabulary','sentences','chunks'])test(name,()=>{const a=JSON.parse(fs.readFileSync(`public/content/${name}.json`));assert.equal(new Set(a.map(x=>x.id)).size,a.length);for(const x of a){for(const k of ['id','en','th','vi'])assert.ok(typeof x[k]==='string'&&x[k].trim());assert.equal(typeof x.pos,'string')}});

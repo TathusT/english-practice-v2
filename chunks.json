@@ -1,0 +1,182 @@
+[
+  {
+    "id": "c-0",
+    "en": "I want to ….",
+    "th": "ผมอยาก…",
+    "vi": "Tôi muốn ….",
+    "level": "A1",
+    "pos": "chunk",
+    "category": "everyday"
+  },
+  {
+    "id": "c-1",
+    "en": "I don't want to ….",
+    "th": "ผมไม่อยาก…",
+    "vi": "Tôi không muốn ….",
+    "level": "A1",
+    "pos": "chunk",
+    "category": "everyday"
+  },
+  {
+    "id": "c-2",
+    "en": "I need to ….",
+    "th": "ผมต้อง…",
+    "vi": "Tôi cần ….",
+    "level": "A1",
+    "pos": "chunk",
+    "category": "everyday"
+  },
+  {
+    "id": "c-3",
+    "en": "I can ….",
+    "th": "ผมสามารถ…ได้",
+    "vi": "Tôi có thể ….",
+    "level": "A1",
+    "pos": "chunk",
+    "category": "everyday"
+  },
+  {
+    "id": "c-4",
+    "en": "I can't … today.",
+    "th": "วันนี้ผมไม่สามารถ…ได้",
+    "vi": "Hôm nay tôi không thể ….",
+    "level": "A1",
+    "pos": "chunk",
+    "category": "everyday"
+  },
+  {
+    "id": "c-5",
+    "en": "I will … tomorrow.",
+    "th": "พรุ่งนี้ผมจะ…",
+    "vi": "Ngày mai tôi sẽ ….",
+    "level": "A1",
+    "pos": "chunk",
+    "category": "everyday"
+  },
+  {
+    "id": "c-6",
+    "en": "I have to ….",
+    "th": "ผมต้อง…",
+    "vi": "Tôi phải ….",
+    "level": "A1",
+    "pos": "chunk",
+    "category": "everyday"
+  },
+  {
+    "id": "c-7",
+    "en": "I like to ….",
+    "th": "ผมชอบ…",
+    "vi": "Tôi thích ….",
+    "level": "A1",
+    "pos": "chunk",
+    "category": "everyday"
+  },
+  {
+    "id": "c-8",
+    "en": "I would like to ….",
+    "th": "ผมอยาก…",
+    "vi": "Tôi muốn ….",
+    "level": "A2",
+    "pos": "chunk",
+    "category": "everyday"
+  },
+  {
+    "id": "c-9",
+    "en": "I'm going to ….",
+    "th": "ผมกำลังจะ…",
+    "vi": "Tôi định ….",
+    "level": "A2",
+    "pos": "chunk",
+    "category": "everyday"
+  },
+  {
+    "id": "c-10",
+    "en": "I might … tonight.",
+    "th": "คืนนี้ผมอาจจะ…",
+    "vi": "Tối nay tôi có thể sẽ ….",
+    "level": "A2",
+    "pos": "chunk",
+    "category": "everyday"
+  },
+  {
+    "id": "c-11",
+    "en": "I hope to … soon.",
+    "th": "ผมหวังว่าจะได้…เร็วๆ นี้",
+    "vi": "Tôi hy vọng sớm được ….",
+    "level": "A2",
+    "pos": "chunk",
+    "category": "everyday"
+  },
+  {
+    "id": "c-12",
+    "en": "I plan to … this weekend.",
+    "th": "ผมวางแผนจะ…สุดสัปดาห์นี้",
+    "vi": "Tôi dự định … vào cuối tuần này.",
+    "level": "A2",
+    "pos": "chunk",
+    "category": "everyday"
+  },
+  {
+    "id": "c-13",
+    "en": "I forgot to ….",
+    "th": "ผมลืม…",
+    "vi": "Tôi quên ….",
+    "level": "A2",
+    "pos": "chunk",
+    "category": "everyday"
+  },
+  {
+    "id": "c-14",
+    "en": "I should … more often.",
+    "th": "ผมควร…บ่อยขึ้น",
+    "vi": "Tôi nên … thường xuyên hơn.",
+    "level": "A2",
+    "pos": "chunk",
+    "category": "everyday"
+  },
+  {
+    "id": "c-15",
+    "en": "I'm not sure if I can ….",
+    "th": "ผมไม่แน่ใจว่าจะ…ได้ไหม",
+    "vi": "Tôi không chắc mình có thể … không.",
+    "level": "B1",
+    "pos": "chunk",
+    "category": "everyday"
+  },
+  {
+    "id": "c-16",
+    "en": "I wish I had time to ….",
+    "th": "ผมอยากมีเวลา…",
+    "vi": "Ước gì tôi có thời gian để ….",
+    "level": "B1",
+    "pos": "chunk",
+    "category": "everyday"
+  },
+  {
+    "id": "c-17",
+    "en": "I've decided to ….",
+    "th": "ผมตัดสินใจแล้วว่าจะ…",
+    "vi": "Tôi đã quyết định ….",
+    "level": "B1",
+    "pos": "chunk",
+    "category": "everyday"
+  },
+  {
+    "id": "c-18",
+    "en": "I'll try to … whenever I can.",
+    "th": "ผมจะพยายาม…เมื่อมีโอกาส",
+    "vi": "Tôi sẽ cố gắng … bất cứ khi nào có thể.",
+    "level": "B1",
+    "pos": "chunk",
+    "category": "everyday"
+  },
+  {
+    "id": "c-19",
+    "en": "I didn't expect to … today.",
+    "th": "ผมไม่คิดว่าวันนี้จะได้…",
+    "vi": "Tôi không ngờ hôm nay mình sẽ ….",
+    "level": "B1",
+    "pos": "chunk",
+    "category": "everyday"
+  }
+]
